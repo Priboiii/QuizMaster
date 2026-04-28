@@ -1,0 +1,37 @@
+/* Import Tailwind v4 */
+@import "tailwindcss";
+
+/* Define your custom theme variables */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Apply the font globally */
+body {
+  font-family: var(--font-sans);
+}
+
+/* =========================================
+   GLOBAL DARK MODE FORM STYLES
+   ========================================= */
+
+input, textarea, select {
+  background-color: #1e293b !important; /* Deep slate background */
+  color: #ffffff !important; /* Bright white text so it is easy to read */
+  border: 1px solid #475569 !important; /* Subtle dark border */
+  border-radius: 0.75rem !important; /* Smooth rounded corners */
+  padding: 0.75rem 1rem !important; /* Comfortable spacing */
+  transition: all 0.2s ease-in-out !important; /* Smooth hover/focus effects */
+}
+
+/* Make placeholder text visible but slightly faded */
+input::placeholder, textarea::placeholder {
+  color: #94a3b8 !important; 
+}
+
+/* Glowing Neon Indigo effect when clicking on a textbox */
+input:focus, textarea:focus, select:focus {
+  outline: none !important;
+  border-color: #818cf8 !important; 
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25) !important;
+}
